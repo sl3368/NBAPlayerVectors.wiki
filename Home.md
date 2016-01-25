@@ -1,4 +1,4 @@
-###Welcome to the NBA Player Vectors Wiki!  
+###Welcome to the NBA Player Vectors Wiki
 
 To reproduce the results I found follow these steps:
 
