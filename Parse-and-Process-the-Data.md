@@ -1,0 +1,1 @@
+Once the data has been downloaded as many CSV files, they must be converted into a format which can be used for inference.
