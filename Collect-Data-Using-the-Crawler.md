@@ -5,9 +5,13 @@ One of the caveats of using this relatively simple method is the automatic namin
 ##To Run
 First make multiple folders which will hold the downloaded files, it is helpful to use a convention surrounding year and line up size (i.e. data/2015/3man). To run the crawler simply pass in the following parameters: 
 
-`node crawler/lineup.js [download_folder] [start_entry] [end_entry]`
+`node crawler/lineup.js [download_folder_path] [start_entry] [end_entry]`
 
-This will 
+This will run the crawler, and download all files to the `[download_folder_path]` of data points from `[start_entry]` to `[end_entry]`. For example, 
+
+`node crawler/lineup.js data/2015/3man 10000 15000`
+
+will download the 5,000 data points to the folder. IMPORTANT: the maximum amount of files which can be downloaded to a folder and prevent overwriting is 100, so the start and end must be within 10000 of each other (there are 100 entries per page). Some of this will require visiting the [basketball reference](http://www.basketball-reference.com/play-index/plus/) site and manually looking at how much needs to be downloaded.
 
 
 
