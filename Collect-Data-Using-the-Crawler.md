@@ -3,8 +3,9 @@ In order to gather data for the model, a crawler was written in Node.js. This cr
 One of the caveats of using this relatively simple method is the automatic naming convention for downloaded files. Files of the same name will be automatically renamed to have a different numeric component (i.e. helloworld.txt and helloworld (1).txt). This convention is limited to number 99, thus more than 100 files of the same folder will start being overwritten. The easy hack around this, is to download 100 files to one folder, and then the next 100 to another folder, so on and so forth. Since most years and number of line ups have <25,000 data points, switching folders only has to happen a few times maintaining the efficacy of the crawler.
 
 ##To Run
-First make multiple folders which will hold the downloaded files, it is helpful to use a convention surrounding year and line up size (i.e. data/2015/3man). To run the crawler simply pass in the following parameters:
-    node crawler/lineup.js [download_folder] [start_entry] [end_entry]
+First make multiple folders which will hold the downloaded files, it is helpful to use a convention surrounding year and line up size (i.e. data/2015/3man). To run the crawler simply pass in the following parameters: 
+
+`node crawler/lineup.js [download_folder] [start_entry] [end_entry]`
 
 This will 
 
