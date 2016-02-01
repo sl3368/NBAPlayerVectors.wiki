@@ -1,0 +1,5 @@
+After running the Stan inference executable it will output a CSV file called: `output.csv`. This has all the information regarding the approximated variables. To make it easier to parse, process, and then display the results in low dimensional space for interpretation a script has been written. For each line up size, there is a different version of `process_inference.py`, which performs the processing. For example, for a 2 man line up:
+
+`python models/2man/process_inference.py [output_csv_filepath] [savefile_path] [number_of_players] [K]`
+
+Number of players, is the number of unique players in the data set (e.g. for 2015 there were 479). `[K]` refers the length of the vectors passed in the R-dump file. The output of the script will be at the `[savefile_path]`, which will have a cPickle dump of: `[inferred_vectors,tsne_of_inferred_vectors,mean_alpha,mean_sigma]`. The `tsne_of_inferred_vectors` are all the players in 2-dimensional space. These vectors can then be displayed in some graphing library such as matplotlib. 
